@@ -17,14 +17,15 @@ Missing a company or a posting? [Open an issue](../../issues/new/choose) or add 
 ## 📋 Internships
 
 <!-- INTERNSHIPS:START -->
-_Last updated: 2026-11-29 21:05 UTC_
+_Last updated: 2026-12-01 03:27 UTC_
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---|---|
+| Anduril | 2027 Business Systems Engineer Intern - AES | Costa Mesa, California, United States | 2026-11-30 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) |
+| IMC Trading | Hardware Machine Learning PhD Research Internship | Chicago, United States | 2026-11-30 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4975945101) |
 | SpaceX | Lead Physical Security Hardware Specialist (East Coast & International) | Cape Canaveral, FL | 2026-11-25 | [Apply](https://boards.greenhouse.io/spacex/jobs/8943369002?gh_jid=8943369002) |
 | SpaceX | Spring 2027 Silicon Engineering Internship/Co-op | Flexible - Any SpaceX Site | 2026-11-25 | [Apply](https://boards.greenhouse.io/spacex/jobs/8636134002?gh_jid=8636134002) |
 | SpaceX | Summer 2027 Silicon Engineering Internship/Co-op | Flexible - Any SpaceX Site | 2026-11-25 | [Apply](https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002) |
-| IMC Trading | Hardware Machine Learning PhD Research Internship | Chicago, United States | 2026-11-25 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4975945101) |
 | SambaNova | Design Verification Engineer Intern | Austin, Texas, United States; San Jose, California, United States | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271308004) |
 | SambaNova | Physical Design Engineer Intern | Austin, Texas, United States; San Jose, California, United States | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271338004) |
 | SambaNova | Post-Silicon Validation Engineer Intern  | Austin, Texas, United States; San Jose, California, United States | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271200004) |
@@ -50,7 +51,7 @@ _Last updated: 2026-11-29 21:05 UTC_
 ## 🎓 New Grad Roles
 
 <!-- NEWGRAD:START -->
-_Last updated: 2026-11-29 21:05 UTC_
+_Last updated: 2026-12-01 03:27 UTC_
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---|---|
