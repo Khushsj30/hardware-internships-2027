@@ -17,7 +17,7 @@ Missing a company or a posting? [Open an issue](../../issues/new/choose) or add 
 ## 📋 Internships
 
 <!-- INTERNSHIPS:START -->
-_Last updated: 2026-12-05 21:03 UTC_
+_Last updated: 2026-12-06 21:01 UTC_
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---|---|
@@ -51,7 +51,7 @@ _Last updated: 2026-12-05 21:03 UTC_
 ## 🎓 New Grad Roles
 
 <!-- NEWGRAD:START -->
-_Last updated: 2026-12-05 21:03 UTC_
+_Last updated: 2026-12-06 21:01 UTC_
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---|---|
