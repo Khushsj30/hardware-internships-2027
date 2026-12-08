@@ -17,7 +17,7 @@ Missing a company or a posting? [Open an issue](../../issues/new/choose) or add 
 ## 📋 Internships
 
 <!-- INTERNSHIPS:START -->
-_Last updated: 2026-12-06 21:01 UTC_
+_Last updated: 2026-12-08 02:44 UTC_
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---|---|
@@ -37,8 +37,6 @@ _Last updated: 2026-12-06 21:01 UTC_
 | Anduril | Winter 2027 Manufacturing Engineer Co-op | Ashville, Ohio, United States; Lexington, Massachusetts, United States; Quincy, Massachusetts, United States; Quonset, Rhode Island, United States | 2026-12-03 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236589007?gh_jid=5236589007) |
 | Anduril | Winter 2027 Quality & Test Engineer Co-op | Ashville, Ohio, United States; Santa Ana, California, United States | 2026-12-03 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5257571007?gh_jid=5257571007) |
 | Anduril | Winter 2027 Systems Engineer Co-op | Quincy, Massachusetts, United States | 2026-12-03 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236599007?gh_jid=5236599007) |
-| IMC Trading | Hardware Machine Learning PhD Research Internship | Chicago, United States | 2026-11-30 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4975945101) |
-| SpaceX | Lead Physical Security Hardware Specialist (East Coast & International) | Cape Canaveral, FL | 2026-11-25 | [Apply](https://boards.greenhouse.io/spacex/jobs/8943369002?gh_jid=8943369002) |
 | SpaceX | Spring 2027 Silicon Engineering Internship/Co-op | Flexible - Any SpaceX Site | 2026-11-25 | [Apply](https://boards.greenhouse.io/spacex/jobs/8636134002?gh_jid=8636134002) |
 | SpaceX | Summer 2027 Silicon Engineering Internship/Co-op | Flexible - Any SpaceX Site | 2026-11-25 | [Apply](https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002) |
 | SambaNova | Design Verification Engineer Intern | Austin, Texas, United States; San Jose, California, United States | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271308004) |
@@ -51,7 +49,7 @@ _Last updated: 2026-12-06 21:01 UTC_
 ## 🎓 New Grad Roles
 
 <!-- NEWGRAD:START -->
-_Last updated: 2026-12-06 21:01 UTC_
+_Last updated: 2026-12-08 02:44 UTC_
 
 | Company | Role | Location | Posted | Link |
 |---|---|---|---|---|
